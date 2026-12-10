@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220">
+  <defs>
+    <clipPath id="c"><rect width="600" height="220" rx="22"/></clipPath>
+    <radialGradient id="g" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#FF4D6A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF4D6A" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .ring { animation: ring 2.4s ease-out infinite; transform-origin: 520px 66px; }
+      @keyframes ring { 0% { transform: scale(.6); opacity: 1 } 100% { transform: scale(1.5); opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="220" fill="#15161B"/>
+    <rect width="600" height="220" fill="url(#g)"/>
+    <rect x="0" width="8" height="55" fill="#FF4D6A"/>
+    <rect x="0" y="55" width="8" height="55" fill="#FF7A4D"/>
+    <rect x="0" y="110" width="8" height="55" fill="#FFC43D"/>
+    <rect x="0" y="165" width="8" height="55" fill="#2EE6A6"/>
+  </g>
+  <rect x="1" y="1" width="598" height="218" rx="21" fill="none" stroke="#2C2D36" stroke-width="2"/>
+
+  <!-- target ring, the way the overlay marks a button -->
+  <circle class="ring" cx="520" cy="66" r="26" fill="none" stroke="#FF4D6A" stroke-width="4"/>
+  <circle cx="520" cy="66" r="10" fill="#FF4D6A"/>
+
+  <g class="sans">
+    <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="2" fill="#FF4D6A">FLAGSHIP</text>
+    <text x="40" y="98" font-size="34" font-weight="900" fill="#FFF6EC">tutorial_overlay</text>
+    <text x="40" y="134" font-size="17" fill="#B4B6C2">Step-by-step lessons drawn right on top of any</text>
+    <text x="40" y="158" font-size="17" fill="#B4B6C2">Windows app — led by an AI agent over MCP.</text>
+    <circle cx="46" cy="190" r="6" fill="#9B5CF6"/>
+    <text x="60" y="196" font-size="15" fill="#8A8C99">C# · .NET</text>
+    <text x="170" y="196" font-size="15" fill="#8A8C99">MCP server</text>
+    <text x="280" y="196" font-size="15" fill="#8A8C99">Claude Code plugin</text>
+  </g>
+</svg>

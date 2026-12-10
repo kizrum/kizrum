@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220">
+  <defs>
+    <clipPath id="c"><rect width="600" height="220" rx="22"/></clipPath>
+    <radialGradient id="g" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#9B5CF6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#9B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="0.4" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FF7A4D"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .o1 { animation: spin 6s linear infinite; transform-origin: 515px 72px; }
+      .o2 { animation: spin 11s linear infinite; transform-origin: 515px 72px; }
+      @keyframes spin { to { transform: rotate(360deg) } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="220" fill="#15161B"/>
+    <rect width="600" height="220" fill="url(#g)"/>
+    <rect x="0" width="8" height="220" fill="#9B5CF6"/>
+    <g fill="#FFFFFF">
+      <circle cx="330" cy="30" r="1.2" opacity=".6"/><circle cx="410" cy="150" r="1" opacity=".5"/>
+      <circle cx="575" cy="170" r="1.4" opacity=".7"/><circle cx="440" cy="40" r="1" opacity=".5"/>
+      <circle cx="580" cy="25" r="1" opacity=".6"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="598" height="218" rx="21" fill="none" stroke="#2C2D36" stroke-width="2"/>
+
+  <!-- a tiny solar system -->
+  <ellipse cx="515" cy="72" rx="34" ry="34" fill="none" stroke="#3A3B46" stroke-width="1.5"/>
+  <ellipse cx="515" cy="72" rx="56" ry="56" fill="none" stroke="#3A3B46" stroke-width="1.5"/>
+  <circle cx="515" cy="72" r="13" fill="url(#sun)"/>
+  <g class="o1"><circle cx="549" cy="72" r="5" fill="#2EE6A6"/></g>
+  <g class="o2"><circle cx="459" cy="72" r="7" fill="#FF4D6A"/></g>
+
+  <g class="sans">
+    <text x="40" y="58" font-size="13" font-weight="800" letter-spacing="2" fill="#9B5CF6">EXPLORE</text>
+    <text x="40" y="98" font-size="34" font-weight="900" fill="#FFF6EC">cosmic</text>
+    <text x="40" y="134" font-size="17" fill="#B4B6C2">An interactive map of the Solar System: planets</text>
+    <text x="40" y="158" font-size="17" fill="#B4B6C2">where they really are, from NASA/JPL data.</text>
+    <circle cx="46" cy="190" r="6" fill="#3178C6"/>
+    <text x="60" y="196" font-size="15" fill="#8A8C99">TypeScript</text>
+    <text x="170" y="196" font-size="15" fill="#8A8C99">In the browser</text>
+  </g>
+</svg>
