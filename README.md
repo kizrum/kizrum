@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Nick. I build software that teaches — shows where, explains why.">
+<img src="assets/banner.svg" width="100%" alt="Hi, I'm Nick. I build software that teaches — shows where, explains why.">
 
 I make tools that leave people knowing more than before. Most software that "helps" just does the job for you;
 I'd rather point at the right button and say why it's the right one — so next time you need no help.
