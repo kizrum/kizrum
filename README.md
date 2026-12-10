@@ -3,8 +3,8 @@
 I make tools that leave people knowing more than before. Most software that "helps" just does the job for you;
 I'd rather point at the right button and say why it's the right one — so next time you need no help.
 
-Mostly **C# and .NET on Windows**, with **TypeScript** for the web. Lately: AI agents talking to desktop apps over
-**MCP**.
+**tutorial_overlay** is C# and .NET on Windows, with AI agents talking to desktop apps over **MCP**.
+**cosmic** is TypeScript in the browser.
 
 ### What I'm building
 

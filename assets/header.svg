@@ -70,7 +70,7 @@
       <animate attributeName="x" values="60;60;530;530;60" keyTimes="0;0.08;0.55;0.92;1" dur="7s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <text x="60" y="306" class="sans" font-size="16" fill="#6E7080" letter-spacing="1">C# · .NET · Windows · MCP · TypeScript</text>
+  <text x="60" y="306" class="sans" font-size="16" fill="#6E7080" letter-spacing="1">C# · .NET · Windows · MCP</text>
 
   <!-- sparkles -->
   <g fill="#FFC43D"><path class="tw1" style="transform-origin:700px 60px" d="M700 44 L704 56 L716 60 L704 64 L700 76 L696 64 L684 60 L696 56 Z"/></g>
